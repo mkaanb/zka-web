@@ -1,8 +1,9 @@
 import type { Localized } from "@/lib/i18n";
+import { PRIVACY } from "./privacy";
 
 /**
  * Page copy for TR and EN.
- * TODO(ZKA): review all copy, especially history, values and certifications.
+ * TODO(ZKA): review all copy, especially history and values.
  */
 
 type L = Localized;
@@ -162,8 +163,8 @@ export const ABOUT = {
   meta: {
     title: { tr: "Hakkımızda", en: "About Us" } as L,
     description: {
-      tr: "ZKA Investment Ltd.: KKTC merkezli tasarım, mühendislik ve çelik yapı şirketi. Hikâyemiz, değerlerimiz ve ekibimiz.",
-      en: "ZKA Investment Ltd.: a design, engineering and steel construction company based in North Cyprus. Our story, values and team.",
+      tr: "ZKA Investment Ltd.: KKTC merkezli tasarım, mühendislik ve çelik yapı şirketi. Hikayemiz ve değerlerimiz.",
+      en: "ZKA Investment Ltd.: a design, engineering and steel construction company based in North Cyprus. Our story and values.",
     } as L,
   },
   eyebrow: { tr: "Hakkımızda", en: "About us" } as L,
@@ -173,7 +174,9 @@ export const ABOUT = {
     en: "We create buildings in harmony with Cyprus's light and land, built with engineering discipline.",
   } as L,
   story: {
-    title: { tr: "Hikâyemiz", en: "Our story" } as L,
+    title: { tr: "Hikayemiz", en: "Our story" } as L,
+    // Photo beside the story text: put the file in /public/about/ and set its path, e.g. "/about/story.jpg".
+    image: "/about/story.jpg" as string,
     paragraphs: [
       {
         tr: "ZKA Investment, Kuzey Kıbrıs'ta güvenilir, hızlı ve estetik yapılara duyulan ihtiyaçtan doğdu. Küçük bir mühendislik ofisi olarak başlayan yolculuğumuz; bugün mimari tasarım, statik proje, çelik imalat ve anahtar teslim inşaatı kapsayan entegre bir yapı şirketine dönüştü.",
@@ -194,26 +197,6 @@ export const ABOUT = {
       { title: { tr: "Kalite", en: "Quality" }, text: { tr: "Her detayda standartların ötesine geçen bir işçilik.", en: "Workmanship that goes beyond the standards in every detail." } },
       { title: { tr: "Sürdürülebilirlik", en: "Sustainability" }, text: { tr: "Geri dönüştürülebilir malzemeler ve verimli tasarım çözümleri.", en: "Recyclable materials and efficient design solutions." } },
     ] as Item[],
-  },
-  timeline: {
-    eyebrow: { tr: "Kilometre taşları", en: "Milestones" } as L,
-    items: [
-      { year: "2010", text: { tr: "Mühendislik ve proje ofisi olarak kuruluş.", en: "Founded as an engineering and design office." } },
-      { year: "2014", text: { tr: "Çelik imalat atölyesinin açılışı.", en: "Opened our steel fabrication workshop." } },
-      { year: "2018", text: { tr: "İlk anahtar teslim villa projesinin tamamlanması.", en: "Completed our first turnkey villa project." } },
-      { year: "2022", text: { tr: "Endüstriyel ve kamu projelerine genişleme.", en: "Expanded into industrial and public projects." } },
-      { year: "2026", text: { tr: "100+ proje ve yeni nesil yapı teknolojileri.", en: "Over 100 projects and next-generation building technology." } },
-    ] as { year: string; text: L }[],
-  },
-  team: {
-    eyebrow: { tr: "Ekibimiz", en: "Our team" } as L,
-    title: { tr: "Yapının arkasındaki insanlar.", en: "The people behind the buildings." } as L,
-    members: [
-      { name: "Ad Soyad", role: { tr: "Kurucu & Genel Müdür", en: "Founder & Managing Director" } },
-      { name: "Ad Soyad", role: { tr: "Mimari Tasarım Lideri", en: "Head of Architecture" } },
-      { name: "Ad Soyad", role: { tr: "Statik Proje Müdürü", en: "Structural Engineering Lead" } },
-      { name: "Ad Soyad", role: { tr: "Şantiye & Çelik İmalat Müdürü", en: "Site & Fabrication Manager" } },
-    ] as { name: string; role: L }[],
   },
 };
 
@@ -301,10 +284,10 @@ export const WHY_STEEL = {
 
 export const QUALITY = {
   meta: {
-    title: { tr: "Kalite & Belgeler", en: "Quality & Certifications" } as L,
+    title: { tr: "Kalite & Güvenlik", en: "Quality & Safety" } as L,
     description: {
-      tr: "ZKA Investment kalite, iş güvenliği ve standartlar: Eurocode, TS, ISO belgeleri ve KTMMOB üyelikleri.",
-      en: "Quality, safety and standards at ZKA Investment: Eurocode, TS, ISO certifications and professional chamber memberships.",
+      tr: "ZKA Investment kalite, iş güvenliği ve standartlar: Eurocode, EN 1090, TS 500 ve TBDY'ye uygun tasarım ve uygulama.",
+      en: "Quality, safety and standards at ZKA Investment: design and execution to Eurocode, EN 1090, TS 500 and Turkish seismic code.",
     } as L,
   },
   eyebrow: { tr: "Kalite", en: "Quality" } as L,
@@ -321,16 +304,6 @@ export const QUALITY = {
       { code: "EN 1090", text: { tr: "Çelik yapı imalatı ve montajı", en: "Execution of steel structures" } },
       { code: "TS 500 / TBDY", text: { tr: "Betonarme ve deprem yönetmelikleri", en: "Concrete and seismic regulations" } },
     ] as { code: string; text: L }[],
-  },
-  certificates: {
-    title: { tr: "Belgeler & üyelikler", en: "Certifications & memberships" } as L,
-    note: { tr: "Belge görselleri yakında eklenecektir.", en: "Certificate images will be added soon." } as L,
-    items: [
-      { name: "ISO 9001", text: { tr: "Kalite Yönetim Sistemi", en: "Quality Management System" } },
-      { name: "ISO 45001", text: { tr: "İş Sağlığı ve Güvenliği", en: "Occupational Health & Safety" } },
-      { name: "ISO 14001", text: { tr: "Çevre Yönetim Sistemi", en: "Environmental Management" } },
-      { name: "KTMMOB", text: { tr: "Kıbrıs Türk Mühendis ve Mimar Odaları Birliği", en: "Union of Cyprus Turkish Chambers of Engineers & Architects" } },
-    ] as { name: string; text: L }[],
   },
   safety: {
     title: { tr: "İş güvenliği politikamız", en: "Our safety policy" } as L,
@@ -396,34 +369,7 @@ export const CAREERS = {
 };
 
 export const LEGAL = {
-  privacy: {
-    title: { tr: "Gizlilik Politikası", en: "Privacy Policy" } as L,
-    description: { tr: "ZKA Investment kişisel verilerin korunması ve gizlilik politikası.", en: "ZKA Investment privacy and personal data protection policy." } as L,
-    body: {
-      tr: [
-        { h2: "Veri sorumlusu" },
-        { p: "Bu web sitesi aracılığıyla toplanan kişisel verilerin sorumlusu ZKA Investment Ltd.'dir." },
-        { h2: "Toplanan veriler" },
-        { p: "İletişim ve başvuru formları aracılığıyla ad, e-posta, telefon ve mesaj içeriğinizi topluyoruz." },
-        { h2: "İşleme amacı" },
-        { p: "Verileriniz yalnızca taleplerinize yanıt vermek, teklif hazırlamak ve başvurularınızı değerlendirmek amacıyla işlenir; üçüncü kişilerle pazarlama amacıyla paylaşılmaz." },
-        { h2: "Haklarınız" },
-        { p: "Verilerinize erişme, düzeltme ve silinmesini talep etme hakkına sahipsiniz. Talepleriniz için bize e-posta ile ulaşabilirsiniz." },
-        { p: "Bu metin bir şablondur ve yayından önce hukuki danışmanınız tarafından gözden geçirilmelidir." },
-      ],
-      en: [
-        { h2: "Data controller" },
-        { p: "ZKA Investment Ltd. is the controller of personal data collected through this website." },
-        { h2: "Data we collect" },
-        { p: "Through our contact and application forms we collect your name, email, phone number and message." },
-        { h2: "Why we process it" },
-        { p: "We process your data only to reply to your enquiry, prepare quotes and assess applications. We never share it with third parties for marketing." },
-        { h2: "Your rights" },
-        { p: "You have the right to access, correct and request deletion of your data. Email us to make a request." },
-        { p: "This text is a template and should be reviewed by your legal adviser before publication." },
-      ],
-    },
-  },
+  privacy: PRIVACY,
   cookies: {
     title: { tr: "Çerez Politikası", en: "Cookie Policy" } as L,
     description: { tr: "ZKA Investment web sitesi çerez kullanımı.", en: "How the ZKA Investment website uses cookies." } as L,
@@ -431,18 +377,18 @@ export const LEGAL = {
       tr: [
         { h2: "Zorunlu çerezler" },
         { p: "Sitenin çalışması için gerekli tercihleri (dil, çerez onayı, giriş animasyonu) tarayıcınızda saklarız." },
-        { h2: "Analiz çerezleri" },
-        { p: "Yalnızca onay vermeniz halinde, siteyi geliştirmek amacıyla anonim kullanım istatistikleri toplanır." },
-        { h2: "Tercihlerinizi değiştirme" },
-        { p: "Tarayıcı ayarlarınızdan çerezleri dilediğiniz zaman silebilirsiniz." },
+        { h2: "Analiz, takip ve reklam çerezleri" },
+        { p: "Sitemizde analiz, takip veya reklam amaçlı çerez kullanılmamaktadır. Bu durum değişirse, söz konusu çerezler yalnızca açık onayınızla yüklenecek ve bu sayfa güncellenecektir." },
+        { h2: "Tarayıcınızda saklanan bilgileri silme" },
+        { p: "Saklanan tercihleri tarayıcı ayarlarınızdan dilediğiniz zaman silebilirsiniz." },
       ],
       en: [
         { h2: "Essential cookies" },
         { p: "We store the preferences the site needs to work (language, cookie consent, intro animation) in your browser." },
-        { h2: "Analytics cookies" },
-        { p: "Only with your consent, we collect anonymous usage statistics to improve the site." },
-        { h2: "Changing your preferences" },
-        { p: "You can clear cookies at any time from your browser settings." },
+        { h2: "Analytics, tracking and advertising cookies" },
+        { p: "This website does not use analytics, tracking or advertising cookies. If that changes, such cookies will only be loaded with your explicit consent, and this page will be updated." },
+        { h2: "Clearing stored information" },
+        { p: "You can clear the stored preferences at any time from your browser settings." },
       ],
     },
   },

@@ -7,7 +7,7 @@
     "projects": "Projects",
     "process": "Process",
     "whySteel": "Why Steel",
-    "quality": "Quality & Certifications",
+    "quality": "Quality & Safety",
     "insights": "Insights",
     "careers": "Careers",
     "contact": "Contact",
@@ -54,12 +54,12 @@
     "contactTitle": "Contact",
     "privacy": "Privacy Policy",
     "cookies": "Cookie Policy",
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "credit": "Website designed and developed by"
   },
   "cookie": {
-    "text": "We use essential cookies and, with your permission, analytics cookies to improve your experience.",
-    "accept": "Accept",
-    "decline": "Essential only",
+    "text": "This site only stores the preferences it needs to work in your browser. We use no analytics, tracking or advertising cookies.",
+    "accept": "OK",
     "more": "Details"
   },
   "form": {

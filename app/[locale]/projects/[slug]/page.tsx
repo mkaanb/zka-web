@@ -45,7 +45,7 @@ export default async function ProjectPage({ params }: Props) {
   const facts = [
     { label: t("location"), value: p.location[locale] },
     { label: t("year"), value: String(p.year) },
-    { label: t("area"), value: `${nf.format(p.area)} m²` },
+    ...(p.area ? [{ label: t("area"), value: `${nf.format(p.area)} m²` }] : []),
     ...(p.steelTons ? [{ label: t("steel"), value: `${nf.format(p.steelTons)} ${t("tons")}` }] : []),
     { label: t("status"), value: t(p.status) },
   ];

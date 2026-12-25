@@ -39,7 +39,7 @@ export default async function AboutPage({ params }: Props) {
       {/* Story */}
       <section className="container-x grid items-center gap-14 py-24 lg:grid-cols-2 lg:py-32">
         <Reveal className="relative aspect-[4/5] overflow-hidden rounded-3xl">
-          <Placeholder seed={2} label={t("placeholderImage")} />
+          <Placeholder seed={2} src={ABOUT.story.image || undefined} alt={ABOUT.story.title[locale]} label={t("placeholderImage")} />
         </Reveal>
         <div>
           <SectionHeading eyebrow={ABOUT.story.title[locale]} title={ABOUT.title[locale]} />
@@ -81,38 +81,6 @@ export default async function AboutPage({ params }: Props) {
               <span className="font-display text-sm text-teal">0{i + 1}</span>
               <h3 className="mt-3 text-xl font-bold">{v.title[locale]}</h3>
               <p className="mt-3 text-sm leading-relaxed text-graphite/65">{v.text[locale]}</p>
-            </Reveal>
-          ))}
-        </ul>
-      </section>
-
-      {/* Timeline */}
-      <section className="bg-paper-2 py-24 lg:py-32">
-        <div className="container-x">
-          <SectionHeading eyebrow={ABOUT.timeline.eyebrow[locale]} title={ABOUT.lead[locale]} className="mb-16" />
-          <ol className="relative grid gap-10 border-l border-graphite/15 pl-8 lg:grid-cols-5 lg:border-t lg:border-l-0 lg:pt-10 lg:pl-0">
-            {ABOUT.timeline.items.map((it, i) => (
-              <Reveal as="li" key={it.year} delay={i * 0.08} className="relative">
-                <span className="absolute top-2 -left-[37px] h-2.5 w-2.5 rounded-full bg-teal ring-4 ring-paper-2 lg:-top-[45px] lg:left-0" />
-                <p className="font-display text-3xl font-extrabold">{it.year}</p>
-                <p className="mt-2 text-sm leading-relaxed text-graphite/65">{it.text[locale]}</p>
-              </Reveal>
-            ))}
-          </ol>
-        </div>
-      </section>
-
-      {/* Team */}
-      <section className="container-x py-24 lg:py-32">
-        <SectionHeading eyebrow={ABOUT.team.eyebrow[locale]} title={ABOUT.team.title[locale]} className="mb-14" />
-        <ul className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-          {ABOUT.team.members.map((m, i) => (
-            <Reveal as="li" key={i} delay={i * 0.08}>
-              <div className="aspect-[3/4] overflow-hidden rounded-2xl">
-                <Placeholder seed={i} />
-              </div>
-              <h3 className="mt-5 font-bold">{m.name}</h3>
-              <p className="text-sm text-graphite/60">{m.role[locale]}</p>
             </Reveal>
           ))}
         </ul>

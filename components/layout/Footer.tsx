@@ -21,15 +21,7 @@ export async function Footer() {
         <div>
           <LogoMark variant="full" tone="dark" className="w-36" />
           <p className="mt-6 max-w-xs text-sm leading-relaxed">{t("tagline")}</p>
-          <div className="mt-6 flex gap-4 text-xs font-semibold uppercase tracking-widest">
-            {Object.entries(SITE.social).map(([k, href]) => (
-              <a key={k} href={href} target="_blank" rel="noopener noreferrer" className="hover:text-teal">
-                {k}
-              </a>
-            ))}
-          </div>
         </div>
-
         <div>
           <h2 className="mb-5 text-xs font-semibold uppercase tracking-[0.25em] text-paper">{t("company")}</h2>
           <ul className="space-y-2.5 text-sm">
@@ -85,6 +77,14 @@ export async function Footer() {
             <Link href="/legal/privacy" className="hover:text-teal">{t("privacy")}</Link>
             <Link href="/legal/cookies" className="hover:text-teal">{t("cookies")}</Link>
           </div>
+        </div>
+        <div className="container-x pb-6 text-[11px] text-paper/40">
+          <p>
+            {t("credit")}{" "}
+            <a href="https://www.adabohem.com/software" target="_blank" rel="noopener" className="hover:text-teal">
+              AdaBohem Creative Tech
+            </a>
+          </p>
         </div>
       </div>
     </footer>

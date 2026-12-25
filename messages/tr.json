@@ -7,7 +7,7 @@
     "projects": "Projeler",
     "process": "Süreç",
     "whySteel": "Neden Çelik",
-    "quality": "Kalite & Belgeler",
+    "quality": "Kalite & Güvenlik",
     "insights": "Blog",
     "careers": "Kariyer",
     "contact": "İletişim",
@@ -54,12 +54,12 @@
     "contactTitle": "İletişim",
     "privacy": "Gizlilik Politikası (KVKK)",
     "cookies": "Çerez Politikası",
-    "rights": "Tüm hakları saklıdır."
+    "rights": "Tüm hakları saklıdır.",
+    "credit": "Web sitesi tasarım ve geliştirme:"
   },
   "cookie": {
-    "text": "Deneyiminizi iyileştirmek için zorunlu çerezler ve izninizle analiz çerezleri kullanıyoruz.",
-    "accept": "Kabul et",
-    "decline": "Yalnızca zorunlu",
+    "text": "Sitemiz yalnızca çalışması için gerekli tercihleri tarayıcınızda saklar. Analiz, takip veya reklam çerezi kullanmıyoruz.",
+    "accept": "Tamam",
     "more": "Detaylar"
   },
   "form": {

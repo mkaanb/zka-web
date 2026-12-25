@@ -21,9 +21,12 @@ export function CookieBanner() {
     } catch {}
   }, []);
 
-  const choose = (value: "all" | "essential") => {
+  // The site sets no analytics or tracking cookies, so this is a notice, not a choice.
+  // If analytics are added later, bring back an Accept / Essential-only choice and load
+  // them only when the stored value is "all".
+  const dismiss = () => {
     try {
-      localStorage.setItem(KEY, value);
+      localStorage.setItem(KEY, "essential");
     } catch {}
     setShow(false);
   };
@@ -47,11 +50,8 @@ export function CookieBanner() {
             </Link>
           </p>
           <div className="mt-4 flex gap-3">
-            <button type="button" onClick={() => choose("all")} className="btn-primary !py-2">
+            <button type="button" onClick={dismiss} className="btn-primary !py-2">
               {t("accept")}
-            </button>
-            <button type="button" onClick={() => choose("essential")} className="btn-ghost !py-2 text-paper">
-              {t("decline")}
             </button>
           </div>
         </motion.div>
